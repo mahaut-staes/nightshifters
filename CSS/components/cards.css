@@ -1,0 +1,72 @@
+.cards {
+  display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+	padding: 50px;
+}
+.card {
+  flex-basis: 250px;
+  flex-grow: 1;
+
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centre le contenu */
+
+  gap: 10px;
+
+  box-shadow: 0px 10px 30px #fb2577;
+  border-radius: 6px;
+}
+
+.images {
+	display: flex;
+	gap: 10px;
+}
+
+
+.card img { 
+	width: 180px;
+	border-radius: 6px;
+	height: 120px;
+	object-fit: cover;
+}
+
+.card h3 {
+	text-align: center;
+	color: #1812ff;
+}
+
+.card-song {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 30px;
+	background-image: url(../../images/imageson.jpg);
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+
+	padding: 60px;
+	box-shadow: 0 10px 30px #628395;
+	
+	margin: 0px;
+	text-align: center;
+	color: white;
+
+	width: 100%;
+	box-sizing: border-box;
+	min-height: 100px;
+
+}
+
+.card-song li {
+	display: inline;
+	text-align: center;
+}
+
+
+
+
+
+
+

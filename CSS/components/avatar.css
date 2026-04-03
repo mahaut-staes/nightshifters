@@ -1,0 +1,26 @@
+.avatar {
+	width: 200px;
+	height: 200px;
+	border-radius: 50%;
+}
+.logo-area {
+  text-align: center;
+  margin: 20px 0; /* espace entre description et logo */
+}
+
+.avatar {
+  width: 150px;
+  height: auto;
+  margin-top: 10px;
+  filter: drop-shadow(0 0 10px #00ffff)
+          drop-shadow(0 0 20px #00ffff)
+          drop-shadow(0 0 30px #00ffff);
+  transition: transform 0.3s, filter 0.3s;
+}
+
+.avatar:hover {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 15px #00ffff)
+          drop-shadow(0 0 25px #00ffff)
+          drop-shadow(0 0 35px #00ffff);
+}
